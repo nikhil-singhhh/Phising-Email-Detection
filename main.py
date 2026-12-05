@@ -37,6 +37,6 @@ y_pred = model.predict(X_test_vectorized)
 accuracy = accuracy_score(y_test , y_pred)
 report = classification_report(y_test , y_pred)
 
-print(f"\n Accuracy : {accuracy :  .2f}")
+print(f"\n Accuracy : {accuracy :.2f}")
 print("Classification Report :")
 print(report)
